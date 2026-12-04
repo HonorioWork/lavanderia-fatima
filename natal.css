@@ -1,0 +1,101 @@
+/* Camada sazonal sobre o layout original. */
+/* Azul fixo com estampa natalina suave nas superfícies claras. */
+body.natal-blue{--natal-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='260' viewBox='0 0 320 260'%3E%3Cg fill='none' stroke='%235585aa' stroke-opacity='.12' stroke-width='1.5' stroke-linejoin='round'%3E%3Cpath d='m40 24-12 18h7L20 63h12L16 85h48L48 63h12L45 42h7L40 24Zm0 62v12M150 42v30m-15-15h30m-26-11 22 22m0-22-22 22M242 150h42v34h-42zM238 143h50v9h-50zM263 143v41m0-41c-22-17-24 5 0 0 22-17 24 5 0 0M86 180l4 10 11 1-9 7 3 11-9-6-9 6 3-11-9-7 11-1z'/%3E%3Ccircle cx='247' cy='53' r='13'/%3E%3Cpath d='M242 40v-6h10v6m-5-6v-9M161 210v24m-12-12h24m-21-9 18 18m0-18-18 18'/%3E%3C/g%3E%3C/svg%3E")}
+body.natal-blue .services,body.natal-blue .process,body.natal-blue .pickup-delivery,body.natal-blue .location-highlight,body.natal-blue .faq,body.natal-blue .legal-page{background-image:var(--natal-pattern),linear-gradient(135deg,#dcecf7,#eaf3fa)!important;background-size:320px 260px,auto!important}
+body.natal-blue .service-card,body.natal-blue .pricing-line,body.natal-blue .legal-card{background:#eaf3fa!important;border-color:#b8d2e4!important}
+body.natal-blue .legal-card{background-image:var(--natal-pattern)!important}
+body.natal-blue .faq-icon{background:#c9e1f1!important;color:#234c68!important}
+body.natal-blue .natal-tree{color:#5585aa!important}
+main section,footer{position:relative}
+.christmas-lights{position:absolute;top:5px;left:0;width:100%;height:24px;border-top:1px solid #8b835b88;display:flex;justify-content:space-around;pointer-events:none;z-index:3;overflow:visible}
+.christmas-lights i{display:block;width:7px;height:12px;border-radius:3px 3px 60% 60%;background:#efc866;color:#efc866;box-shadow:0 2px 10px currentColor;animation:natal-glow 3.8s ease-in-out infinite;animation-delay:var(--delay)}
+.christmas-lights i:nth-child(3n){background:#d27564;color:#d27564}.christmas-lights i:nth-child(3n + 1){background:#80bbaa;color:#80bbaa}.natal-blue .christmas-lights i:nth-child(3n + 1){background:#8ccded;color:#8ccded}
+main section .natal-tree,footer .natal-tree{width:70px;height:100px;opacity:.75;top:38px;right:12px;color:#43836a}
+main section .natal-tree.left,footer .natal-tree.left{top:auto;bottom:18px;left:12px;right:auto}
+.natal-tree svg{width:100%;height:100%;fill:#43836a10;filter:drop-shadow(0 2px 3px #0001)}
+.natal-sparkles i{animation:natal-glow 4s ease-in-out infinite}.natal-sparkles i:nth-child(2){animation-delay:1.3s}.natal-sparkles i:nth-child(3){animation-delay:2.5s}
+@keyframes natal-glow{0%,100%{opacity:.45;filter:brightness(.9)}50%{opacity:1;filter:brightness(1.25)}}
+@media(max-width:700px){main section .natal-tree,footer .natal-tree{width:32px;height:48px;right:3px;top:32px;opacity:.55}main section .natal-tree.left,footer .natal-tree.left{left:3px;bottom:8px}.christmas-lights i{width:5px;height:9px}.christmas-lights i:nth-child(even){display:none}}
+@media(prefers-reduced-motion:reduce){.christmas-lights i,.natal-sparkles i{animation:none}}
+.natal-tree{position:absolute;width:52px;height:80px;right:24px;top:28px;color:#9b854d;opacity:.42;pointer-events:none;z-index:2}.natal-tree.left{left:22px;right:auto;top:auto;bottom:24px}.hero .natal-tree,.final-cta .natal-tree{color:#eed8a1;opacity:.65}.natal-sparkles{position:absolute;inset:-9px;pointer-events:none;overflow:visible;color:#d4b667}.natal-sparkles i{position:absolute;font-style:normal;font-size:17px;line-height:1;text-shadow:0 0 7px #d9bf7850}.natal-sparkles i:nth-child(1){left:5%;top:-3px}.natal-sparkles i:nth-child(2){right:4%;bottom:-2px;font-size:13px}.natal-sparkles i:nth-child(3){right:-2px;top:3px;font-size:10px}.btn{position:relative;overflow:visible!important}.theme-preview{position:fixed;bottom:12px;right:12px;z-index:10000;padding:10px 14px;background:#fffdf6;color:#274754;border:1px solid #d8cba7;border-radius:12px;box-shadow:0 4px 22px #0002;font-size:12px;display:flex;gap:8px;align-items:center}.theme-preview button{padding:6px 10px;border-radius:6px;border:1px solid #c5d3d5}.theme-preview button[aria-pressed="true"]{background:#173f50;color:white}.theme-preview span{font-weight:600}
+body.natal-blue{--blue-primary:#2B7A9E;--blue-primary-hover:#1D5F7E;--blue-primary-light:#3D8FB5;--pastel-blue-50:#EEF5FA;--pastel-blue-100:#DCE8F0;--surface-soft:#F6FAFD}body.natal-blue .hero-scrim{background:linear-gradient(90deg,rgba(8,22,31,.89),rgba(8,22,31,.68) 42%,rgba(8,22,31,.26) 76%),linear-gradient(0deg,rgba(8,22,31,.93),rgba(8,22,31,.3) 65%)}body.natal-blue .christmas-label{background:#103d56c9}body.natal-blue .natal-tree{color:#52869a}body.natal-blue .hero .natal-tree,body.natal-blue .final-cta .natal-tree{color:#eed8a1}@media(max-width:700px){.natal-tree{width:27px;height:43px;right:8px;top:12px;opacity:.3}.natal-tree.left{left:7px;bottom:10px}.theme-preview{bottom:8px;right:8px;padding:7px;font-size:10px}.preview-note{bottom:60px;font-size:8px}.theme-preview button{padding:7px 10px}}
+:root{--blue-primary:#28745a;--blue-primary-hover:#19533e;--blue-primary-light:#438d70;--pastel-blue-50:#f0f6ef;--pastel-blue-100:#e3eee2;--surface-soft:#f6f8f1}
+.preview-note{position:fixed;bottom:12px;left:12px;z-index:9999;background:#fff9e9;color:#5b4826;padding:7px 12px;border:1px solid #c5ad70;border-radius:6px;font-size:10px;letter-spacing:1px;pointer-events:none}
+.christmas-label{display:inline-block;color:#ecd29a;background:#173f32b8;border:1px solid #baa56788;border-radius:30px;padding:8px 16px;font-size:12px;letter-spacing:1px;margin-bottom:18px}
+.hero-scrim{background:linear-gradient(90deg,rgba(8,31,25,.89),rgba(8,31,25,.68) 42%,rgba(8,31,25,.26) 76%),linear-gradient(0deg,rgba(8,31,25,.93),rgba(8,31,25,.3) 65%)}
+.hero-title em::after{background:rgba(187,158,79,.52)}
+.logo-mark{width:52px;height:52px;border:1px solid #d6bd7c}
+.logo-mark img{object-fit:contain}
+.site-header{border-bottom:1px solid #d3b77333}
+.hero:after{content:'✧';position:absolute;right:6%;top:130px;color:#e8cc8b;z-index:2;font-size:72px;pointer-events:none}
+.service-card{border-top:2px solid #bfa66a}
+@media(max-width:700px){.logo-mark{width:42px;height:42px}.hero:after{right:20px;top:105px;font-size:32px}.christmas-label{font-size:10px;padding:7px 12px}.hero-scrim{background:linear-gradient(180deg,rgba(8,31,25,.92),rgba(8,31,25,.8) 52%,rgba(8,31,25,.94))}}
+/* Azul natalino: fundos suaves, creme e pontos de cor. */
+body.natal-blue{--pastel-white:#e7f0f5;--surface-panel:#f5eedf;--surface-soft:#e0edf3;--pastel-blue-100:#cbdfe9;background:#e7f0f5}
+body.natal-blue .services{background:radial-gradient(ellipse at 95% 15%,#efddbe80,transparent 48%),linear-gradient(150deg,#d7e8f1,#e9f0ed)}
+body.natal-blue .process{background:linear-gradient(135deg,#f2e7d1,#e9efea)}
+body.natal-blue .pickup-delivery{background:linear-gradient(125deg,#dae9ef,#e2ebdc)}
+body.natal-blue .location-highlight{background:linear-gradient(145deg,#d5e5ef,#e9e1cd)}
+body.natal-blue .faq{background:linear-gradient(130deg,#e5eef2,#f0e4d0)}
+body.natal-blue .site-header.is-scrolled{background:rgba(222,235,242,.98);border-bottom:1px solid #c7ab70}
+body.natal-blue .service-card,body.natal-blue .pricing-line{background:#f4edde;border-color:#d0b987}
+body.natal-blue .faq-item{border-color:#b9cbd0}
+body.natal-blue .faq-icon{background:#dec78f;color:#183e53}
+body.natal-blue .christmas-label{border-color:#b6645c;color:#ffe2ac}
+body.natal-blue .natal-tree{color:#367a70}
+body.natal-blue .christmas-lights i:nth-child(3n){background:#c6594e;color:#c6594e}
+body.natal-blue .section-title em{color:#9e4940}
+/* Contraste entre fundo e caixas — revisão natalina azul. */
+body.natal-blue .services,body.natal-blue .process,body.natal-blue .pickup-delivery,body.natal-blue .location-highlight,body.natal-blue .faq,body.natal-blue .legal-page{background-image:var(--natal-pattern),linear-gradient(135deg,#b5d6ec,#c9e2f1)!important}
+body.natal-blue .pricing-line,body.natal-blue .location-card,body.natal-blue .legal-card{background-color:#f0f8ff!important;border:1px solid #8fb8d0!important;box-shadow:0 8px 22px -14px #174d7299}
+body.natal-blue .faq-item{background:#edf7ff;border:1px solid #9fc3da;border-left:3px solid #548c76;border-radius:12px;margin-bottom:12px;padding:0 16px}
+body.natal-blue .faq-icon{background:#d6e9df!important;color:#235c46!important}
+body.natal-blue .location-card-icon{background:#d5eadf;color:#24694f}
+body.natal-blue .pickup-delivery-card{background-image:var(--natal-pattern),linear-gradient(120deg,#143d62,#246f89);border:1px solid #729eae}
+body.natal-blue .process-step{background:#edf7ff;border:1px solid #9fc3da;border-top:3px solid #548c76;border-radius:18px;padding:24px 18px}
+body.natal-blue .legal-card{background-image:var(--natal-pattern)!important}
+body.natal-blue .natal-tree{color:#34795d!important;opacity:.65}
+body.natal-blue .christmas-label{border-color:#8db99f}
+body.natal-blue .pricing-line{background-image:var(--natal-pattern)!important;background-position:right bottom!important}
+/* Ajustes exclusivos para celular: o desktop permanece igual. */
+@media(max-width:620px){
+ body.natal-blue .container{padding-inline:20px}
+ body.natal-blue main section:not(.hero){padding-top:58px;padding-bottom:52px}
+ body.natal-blue .hero{padding-top:110px;padding-bottom:36px;min-height:auto}
+ body.natal-blue .hero-content{padding-top:12px}
+ body.natal-blue .hero-title{font-size:clamp(30px,8.2vw,42px);line-height:1.16;letter-spacing:-.8px}
+ body.natal-blue .hero-lead{font-size:15px;line-height:1.7}
+ body.natal-blue .christmas-label{max-width:calc(100% - 24px);font-size:10px;letter-spacing:.3px;padding:8px 11px;margin-bottom:18px}
+ body.natal-blue .hero-scrim{background:linear-gradient(180deg,rgba(8,28,44,.92),rgba(8,28,44,.81) 55%,rgba(8,28,44,.96))}
+ body.natal-blue .hero-ctas{gap:18px;margin-bottom:24px}
+ body.natal-blue main .btn{min-height:48px;max-width:100%;white-space:normal;text-align:center;padding:14px 18px;font-size:14px;line-height:1.45}
+ body.natal-blue .hero-info-strip{gap:10px}
+ body.natal-blue .hero-info-strip a{padding:14px 16px;border-radius:12px;background:#153e55b8}
+ body.natal-blue .section-title{font-size:clamp(26px,7vw,34px);line-height:1.2}
+ body.natal-blue .section-lead{font-size:15px;line-height:1.65}
+ body.natal-blue .services-showcase,body.natal-blue .pricing-panel,body.natal-blue .differentials-panel{gap:18px;grid-template-columns:minmax(0,1fr)}
+ body.natal-blue .service-feature,body.natal-blue .service-row,body.natal-blue .pricing-line,body.natal-blue .differential-line{min-width:0;border-radius:18px}
+ body.natal-blue .pickup-delivery-card{grid-template-columns:minmax(0,1fr);gap:20px;padding:26px 22px;border-radius:20px;text-align:left}
+ body.natal-blue .pickup-delivery-card .btn{width:100%}
+ body.natal-blue .process-track{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:34px}
+ body.natal-blue .process-track:before{display:none}
+ body.natal-blue .process-step{padding:24px 20px}
+ body.natal-blue .location-highlight .container{grid-template-columns:minmax(0,1fr);gap:28px}
+ body.natal-blue .location-card{padding:18px;border-radius:14px;min-width:0}
+ body.natal-blue .faq-item{padding-inline:14px;margin-bottom:12px}
+ body.natal-blue .faq-question{min-height:60px;gap:14px;font-size:15px;line-height:1.5}
+ body.natal-blue .faq-answer p{padding-right:0;font-size:14px;line-height:1.7}
+ body.natal-blue .legal-page{padding:36px 16px}
+ body.natal-blue .legal-card{padding:24px 20px;overflow-wrap:anywhere}
+ body.natal-blue .services,body.natal-blue .process,body.natal-blue .pickup-delivery,body.natal-blue .location-highlight,body.natal-blue .faq,body.natal-blue .legal-page{background-size:240px 195px,auto!important}
+ body.natal-blue main section .natal-tree,body.natal-blue footer .natal-tree{width:28px;height:40px;top:18px;right:5px;opacity:.5;z-index:0}
+ body.natal-blue main section .natal-tree.left,body.natal-blue footer .natal-tree.left{top:auto;bottom:8px;left:5px}
+ body.natal-blue main section>.container{position:relative;z-index:1}
+ body.natal-blue .hero:after{top:88px;right:20px;font-size:25px}
+ body.natal-blue .christmas-lights{height:16px;top:3px}
+ body.natal-blue .christmas-lights i{width:5px;height:8px;box-shadow:0 2px 6px currentColor}
+ body.natal-blue .natal-sparkles{inset:-6px}
+ body.natal-blue .natal-sparkles i{font-size:12px}
+ body.natal-blue .preview-note{position:static;padding:7px 10px;border-radius:0;text-align:center;font-size:8px;letter-spacing:.7px}
+ body.natal-blue .footer{padding-bottom:28px}
+}
